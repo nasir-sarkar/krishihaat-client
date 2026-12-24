@@ -89,10 +89,10 @@ export function DashboardSidebar({ role }: { role: UserRole }) {
         <Sidebar collapsible="icon">
             <SidebarHeader className="h-16 justify-center border-b border-sidebar-border">
                 <Link href="/" className="flex items-center gap-2.5 overflow-hidden">
-                    <span className="flex size-8 shrink-0 items-center justify-center rounded-md bg-mango text-[#1f2a12]">
-                        <Sprout aria-hidden className="size-4" />
+                    <span className="flex size-9 shrink-0 items-center justify-center rounded-md bg-mango text-[#1f2a12] group-data-[collapsible=icon]:size-8">
+                        <Sprout aria-hidden className="size-5" />
                     </span>
-                    <span className="font-heading text-lg font-bold whitespace-nowrap group-data-[collapsible=icon]:hidden">KrishiHaat</span>
+                    <span className="font-heading text-xl font-bold tracking-tight whitespace-nowrap group-data-[collapsible=icon]:hidden">KrishiHaat</span>
                 </Link>
             </SidebarHeader>
             <SidebarContent>

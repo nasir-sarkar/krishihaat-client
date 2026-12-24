@@ -39,8 +39,8 @@ export function TopBar({ role, user }: { role: UserRole; user: { name: string; i
                 <ThemeToggle />
                 <Link href="/dashboard/profile" className="flex min-w-0 items-center gap-2.5">
                     <UserAvatar src={current.image} name={current.name} />
-                    <span className="hidden min-w-0 leading-tight sm:block">
-                        <span className="block max-w-40 truncate font-semibold">{current.name}</span>
+                    <span className="block min-w-0 leading-tight">
+                        <span className="block max-w-20 truncate font-semibold sm:max-w-40">{current.name}</span>
                         <span className="block text-sm text-muted-foreground">{ROLE_META[role].label}</span>
                     </span>
                 </Link>

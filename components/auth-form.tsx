@@ -87,6 +87,7 @@ export function AuthForm({ mode, redirectTo }: { mode: AuthMode; redirectTo: str
         event.preventDefault()
         if (!validate()) return
         setSubmitting(true)
+        sessionStorage.removeItem("google-login")
 
         const { error } = isRegister
             ? await signUp.email({
@@ -113,8 +114,12 @@ export function AuthForm({ mode, redirectTo }: { mode: AuthMode; redirectTo: str
     }
 
     const handleGoogle = async () => {
+        sessionStorage.setItem("google-login", "1")
         const { error } = await signIn.social({ provider: "google", callbackURL: redirectTo })
-        if (error) toast.error(error.message || "Google login failed")
+        if (error) {
+            sessionStorage.removeItem("google-login")
+            toast.error(error.message || "Google login failed")
+        }
     }
 
     return (

@@ -3,6 +3,7 @@ import { Bricolage_Grotesque, Hind_Siliguri } from "next/font/google"
 
 import "./globals.css"
 import { ThemeProvider } from "@/components/theme-provider"
+import { LoginToast } from "@/components/shared/login-toast"
 import { AppToaster } from "@/components/shared/app-toaster"
 import { cn } from "@/lib/utils"
 
@@ -26,6 +27,7 @@ export default function RootLayout({ children }: Readonly<{ children: React.Reac
                 <ThemeProvider defaultTheme="light">
                     {children}
                     <AppToaster />
+                    <LoginToast />
                 </ThemeProvider>
             </body>
         </html>
